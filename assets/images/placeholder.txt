@@ -1,0 +1,13 @@
+# Placeholder for images
+# Add your app images here:
+# - logo.png
+# - onboarding_1.png
+# - onboarding_2.png
+# - onboarding_3.png
+# - service_icons/
+
+
+
+
+
+

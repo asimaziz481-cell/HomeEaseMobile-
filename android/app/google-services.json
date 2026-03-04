@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "725812717484",
+    "project_id": "homeease-a52ec",
+    "storage_bucket": "homeease-a52ec.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:725812717484:android:d8e7058899dd907dadbc09",
+        "android_client_info": {
+          "package_name": "com.example.homeease"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDwnuR_-OlyHe5hbhHGuNMTC7n4TxNilrQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
